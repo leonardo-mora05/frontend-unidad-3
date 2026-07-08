@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/frontend-unidad-3/static/css/main.f855e6bc.css",
+    "main.js": "/frontend-unidad-3/static/js/main.3e2dd374.js",
+    "index.html": "/frontend-unidad-3/index.html",
+    "main.f855e6bc.css.map": "/frontend-unidad-3/static/css/main.f855e6bc.css.map",
+    "main.3e2dd374.js.map": "/frontend-unidad-3/static/js/main.3e2dd374.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.f855e6bc.css",
+    "static/js/main.3e2dd374.js"
+  ]
+}
